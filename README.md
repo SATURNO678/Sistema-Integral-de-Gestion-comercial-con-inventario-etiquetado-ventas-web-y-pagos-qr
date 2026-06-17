@@ -1,0 +1,1 @@
+# Sistema-Integral-de-Gestion-comercial-con-inventario-etiquetado-ventas-web-y-pagos-qr
